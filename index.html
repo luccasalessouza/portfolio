@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lucca Sales — Desenvolvedor Front-End Web (React, TypeScript, JavaScript, Tailwind CSS, Vite, Acessibilidade Web) e Mobile Nativo Android (Kotlin, Android Studio). Estudante de Ciência da Computação na UFOP e desenvolvedor no TerraLAB."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <title>Lucca Sales — Front-End Developer</title>
+    <script>
+      (function () {
+        try {
+          var key = 'portfolio-theme';
+          var stored = window.localStorage.getItem(key);
+          var theme = stored === 'dark' ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          document.documentElement.style.colorScheme = theme;
+        } catch {
+          // Ignore storage access errors in restricted environments
+        }
+      })();
+    </script>
+  </head>
+  <body
+    class="bg-white text-zinc-950 antialiased selection:bg-zinc-900 selection:text-white dark:bg-zinc-950 dark:text-zinc-50 dark:selection:bg-zinc-100 dark:selection:text-zinc-950"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

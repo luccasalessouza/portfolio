@@ -1,0 +1,28 @@
+# Local & private workspace files (NEVER commit)
+GEMINI.md
+private/
+
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs & caches
+*.log
+npm-debug.log*
+.vite/
+.eslintcache
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+*.local
+.vscode/*
+!.vscode/extensions.json
+.idea/
